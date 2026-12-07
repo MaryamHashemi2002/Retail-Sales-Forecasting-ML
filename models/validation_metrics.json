@@ -1,0 +1,10 @@
+{
+    "validation_start": "2015-06-19",
+    "validation_end": "2015-07-31",
+    "train_rows": 969264,
+    "validation_rows": 47945,
+    "MAE": 1050.6832992091931,
+    "RMSE": 1628.7259255304298,
+    "R2": 0.8073700276899166,
+    "RMSPE_nonzero_sales": 0.2535202078767937
+}

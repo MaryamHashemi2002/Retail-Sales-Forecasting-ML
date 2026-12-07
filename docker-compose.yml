@@ -1,0 +1,10 @@
+services:
+  retail-sales-api:
+    build: .
+    image: retail-sales-forecasting-api:local
+    container_name: retail-sales-api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./models:/app/models:ro
+    restart: unless-stopped
